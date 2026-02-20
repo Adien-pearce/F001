@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Local configuration
+*.local.yaml
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+firebase-debug.log*
+
+# Firebase emulators
+.firebase/
+firestore.indexes.json
+firestore.rules
+database.rules.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
